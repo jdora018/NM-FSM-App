@@ -48,3 +48,11 @@ variable "flask_image_tag" {
   type    = string
   default = "latest"
 }
+# Enable Major Field
+variable "enable_major_field" {
+  type    = map(string)
+  default = {
+   staging    = "true"
+   production = "false"
+  }
+}
